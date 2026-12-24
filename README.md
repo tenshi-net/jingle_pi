@@ -8,6 +8,8 @@
 
 Had I had more time, I would've made a cleaner circuit and coded everything on my own, but I was strapped for time and too early in my Python learning to pull the whole thing off right now. _Something to improve for next year!_
 
+I have a quick [video demonstration](https://www.youtube.com/watch?v=af-UbnhFUf0) over on my newly-created Youtube channel.
+
 ## How to use
 
 Once you wire up your circuits (see my [Wokwi sketch](https://wokwi.com/projects/484286624270195713) for an example), either copy the code from `jingle_pi.py` into the script editor you use with your Pico. Ensure your pins are set up correctly: if you do a different setup than my own, make sure you account for that in the script. 
